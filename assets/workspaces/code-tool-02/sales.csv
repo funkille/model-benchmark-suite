@@ -1,0 +1,6 @@
+id,region,status,amount
+1,East,completed,120.00
+2,West,completed,90.50
+3,East,pending,400.00
+4,North,completed,80.25
+5,West,completed,60.00

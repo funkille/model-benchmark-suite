@@ -1,0 +1,4 @@
+id,sale_id,status,amount
+r1,1,completed,20.00
+r2,2,pending,10.00
+r3,4,completed,5.25

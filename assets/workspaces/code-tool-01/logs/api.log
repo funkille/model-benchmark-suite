@@ -1,0 +1,4 @@
+2026-07-18T10:02:09Z INFO request=r1 ok
+2026-07-18T10:03:11Z ERROR request=r2 upstream timeout
+2026-07-18T10:03:12Z ERROR request=r3 upstream timeout
+2026-07-18T10:03:14Z ERROR request=r2 retry failed

@@ -1,0 +1,4 @@
+interface:
+  display_name: "通用模型能力测评套件"
+  short_description: "自动实测当前执行模型的五维综合能力并生成可信评分报告"
+  default_prompt: "Use $model-benchmark-suite 开始执行标准测评，测试当前执行模型并生成完整报告。"
